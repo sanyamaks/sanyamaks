@@ -8,8 +8,6 @@
 
 Building web and mobile products, automating workflows, and turning complex problems into practical solutions.
 
-Based in Serbia
-
 [Explore my repositories](https://github.com/sanyamaks?tab=repositories)
 
 </div>
